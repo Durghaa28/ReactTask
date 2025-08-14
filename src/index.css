@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* For the entire page */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fce4ec; /* Light pink background */
+}
+
+/* For the main app container */
+#root {
+  padding: 20px;
+  background-color: #fff0f6; /* Softer pink inside box */
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1); /* Soft shadow */
+  border-radius: 10px;
+  max-width: 1200px;
+  margin: 40px auto;
+}
